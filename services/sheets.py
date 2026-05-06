@@ -35,7 +35,7 @@ def append_rows(spreadsheet_id, range_notation, values):
 def create_spreadsheet(title):
     svc = _service()
     body = {"properties": {"title": title}}
-    return svc.spreadsheets().create(body=body, fields="spreadsheetId, spreadsheetUrl").execute()
+    return svc.spreadsheets().create(body=body, fields="spreadsheetId,spreadsheetUrl").execute()
 
 
 def get_spreadsheet_info(spreadsheet_id):
